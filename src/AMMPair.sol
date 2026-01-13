@@ -6,8 +6,8 @@ import {MockERC20} from "./MockERC20.sol";
 
 /**
  * @title AMMPair
- * @notice Professional AMM implementation using constant product formula (x * y = k)
- * @dev Phase 2 - includes reentrancy protection, storage packing, flash swaps, skim/sync
+ * @notice Constant product AMM pair (x * y = k)
+ * @dev Includes reentrancy protection, storage packing, flash swaps, and skim/sync
  */
 contract AMMPair is AMMERC20 {
     // ============ State Variables ============
